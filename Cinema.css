@@ -1,0 +1,77 @@
+/*css reset */
+*{
+    margin: 0%;
+    padding: 0%;
+}
+nav{
+    background-color: rgb(205, 229, 255);
+color: darkblue;
+padding: 15px;
+}
+
+nav h2{
+    color:sandybrown;
+}
+.banner{
+    background-image: url(./Bg.jpeg) ;
+    height: 30vh;
+    text-align: center;
+    background-repeat: no-repeat; 
+background-size: cover;
+display:flex;
+flex-direction: column;
+justify-content: center;
+color:brown;
+}
+.banner-text{
+    background-color: rgba(200, 80, 151, 0.3)
+;padding: 10px 0px;
+}
+.category{
+    margin-top: 19px;
+    padding-left: 10px ;
+}
+.categories{
+    display: flex;
+    gap: 200px;
+    padding-top: 10px;
+    padding-left: 22px;
+}
+.action{
+    background-color: rgb(196, 220, 255) !important;
+    padding: 10px;
+    border-radius: 20px;
+}
+.comedy{
+    background-color: rgb(245, 203, 151);
+    padding: 10px;
+    border-radius: 20px;
+}.horror{
+    background-color: rgb(244, 171, 82);
+    padding: 10px;
+    border-radius: 20px;
+}
+.cartoon{
+    background-color: rgb(243, 148, 33);
+    padding: 10px;
+    border-radius: 20px;
+}
+.categories div{
+    padding: 10px;
+border-radius: 20px;
+margin-top: 20px;
+cursor: pointer;
+}
+.categories a{
+    text-decoration: none;
+    color: white;
+}
+.videos{
+   padding:50px; 
+   display:grid;
+   grid-template-columns:1fr 1fr 1fr;
+   gap:30px;
+}
+.videos h2{
+    color:rgb(90, 58, 16);
+}
